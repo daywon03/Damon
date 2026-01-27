@@ -1,56 +1,87 @@
 ## Hi there 👋
 
-#  I'm Damon 👨🏽‍🎓
+# I'm Damon 👨🏽‍🎓
 
-<!--**`Digital Craftsman (Developer/Filmmaker/Creator)`**-->
+**Full-stack & Web3 developer passionate about blockchain, AI and fintech.**
 
-A full stack web developer passionate about blockchain and AI. Always seeking new challenges, I actively participate in hackathons to push the boundaries of my skills and creativity. My thirst for knowledge drives me to constantly explore new technological horizons and innovate in my projects. 
+Self-learner with a growth mindset, I build scalable applications from concept to production. Currently focused on fintech solutions, smart contracts and decentralized technologies. I thrive in hackathons and love shipping real-world products that solve problems.
 
 ---
 
 ### 🧰 Languages and Tools
 
-<img align="left" alt="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img align="left" alt="NodeJS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-<img align="left" alt="TypeScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
-<img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-<img align="left" alt="Linux" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-<img align="left" alt="HTML" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" />
-<img align="left" alt="CSS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" />
 <img align="left" alt="JavaScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" />
+<img align="left" alt="TypeScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
+<img align="left" alt="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+<img align="left" alt="NextJS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
+<img align="left" alt="NodeJS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
 <img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />
-<img align="left" alt="C++" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-line.svg" /> 
-<img align="left" alt="Rust" width="30px" style="padding-right:10px;" src="https://rustacean.net/assets/cuddlyferris.svg" />
+<img align="left" alt="Solidity" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" />
+<img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
+<img align="left" alt="MySQL" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
+<img align="left" alt="Docker" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
+<img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
 <br>
-
 <br/>
 
-#
+---
 
-### 📊 Stats
+### 🚀 Featured Projects
 
-![Forrest's GitHub stats](https://github-readme-stats.vercel.app/api?username=daywon03&show_icons=true&theme=gruvbox)
+**🏥 Medlink** – Full-stack medical platform optimizing patient-doctor workflows  
+`React` `TypeScript` `Node.js` `Prisma` `MySQL`  
+↳ Focus on clean architecture, developer experience and reliability
 
-#
-<!-- ![GitHub Streak](https://streak-stats.demolab.com?user=ks-mehdi&theme=gruvbox&border_radius=4.5) -->
-### 📋 List of hackathons
+**💰 Fintech Web Platform – Cashflow Positif** – Professional SaaS connecting wealth advisors and clients  
+`React` `TypeScript` `Node.js` `Fastify` `Prisma` `MySQL`  
+↳ Secure REST APIs, authentication, notifications, database optimization
 
-| Organizer     | Project       | Date          | Location      |
-| ------------- | ------------- | ------------- | ------------- |
-| Alephium      | AlphPay       | Feb 2025      |Auxerre, France |
-| AI Action Summit  | Emergency AI  | Feb 2025  | Levalois, France |
-| EPFL  | MyReview  | March 2025  | Lausanne,  Switzerland      |
-<!--
-**daywon03/daywon03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**⛓️ Blockchain DApps** – Smart contracts and decentralized applications  
+`Solidity` `Hardhat` `Web3.js` `Ethereum` `Alephium`  
+↳ Gas optimization, security audits, user-friendly interfaces
 
-Here are some ideas to get you started:
+**🤖 AI Agent for Doctolib** – Conversational AI for medical appointment booking  
+`React` `TypeScript` `Python` `Mistral AI` `Docker`  
+↳ Built at AI Action Summit hackathon 2025
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**🔐 Decentralized Payment System – AlphPay** – Blockchain payment solution with smart contracts  
+`React` `Blockchain` `Ralph` `Docker` `Yarn`  
+↳ Built at Alephium hackathon 2025
+
+Explore more on my portfolio 👉 [damon-portfolio-psi.vercel.app](https://damon-portfolio-psi.vercel.app/)
+
+---
+
+### 📊 GitHub Stats
+
+![Damon's GitHub stats](https://github-readme-stats.vercel.app/api?username=daywon03&show_icons=true&theme=gruvbox)
+
+---
+
+### 🏆 Hackathons
+
+| Organizer         | Project       | Date         | Location              |
+| ----------------- | ------------- | ------------ | --------------------- |
+| Alephium          | AlphPay       | Feb 2025     | Auxerre, France       |
+| AI Action Summit  | Emergency AI  | Feb 2025     | Levallois, France     |
+| EPFL              | MyReview      | March 2025   | Lausanne, Switzerland |
+| SUI               | Suiccession   | Nov 2025     | Paris, France
+
+---
+
+### 💼 Currently
+
+- 🔭 Working on **Medlink** – a comprehensive medical management platform
+- 🌱 Learning **Rust**, **Advanced Solidity patterns**, **DevOps best practices**
+- 👯 Open to collaborate on **Web3**, **fintech** and **AI-powered** projects
+- 💬 Ask me about **React**, **TypeScript**, **Smart Contracts**, **REST APIs**
+- 📫 Reach me: **damonb.pro@gmail.com**
+- 📍 Based in **Paris, France**
+
+---
+
+### 🌐 Connect with me
+
+Portfolio: [damon-portfolio-psi.vercel.app](https://damon-portfolio-psi.vercel.app/)  
+LinkedIn: [linkedin.com/in/ba-damon](https://linkedin.com/in/ba-damon)  
+Email: damonb.pro@gmail.com
